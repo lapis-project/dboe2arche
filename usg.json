@@ -1,0 +1,4745 @@
+{
+    "h412_qdbn-d16e2": [],
+    "h412_qdbn-d16e23": [],
+    "h412_qdb-d1e81": [],
+    "h412_qdb-d1e106": [],
+    "h412_qdb-d1e134": [],
+    "h412_qdb-d1e159": [],
+    "h412_qdb-d1e186": [],
+    "h412_qdb-d1e209": [],
+    "h412_qdb-d1e296": [],
+    "h412_qdb-d1e323": [],
+    "h412_qdb-d1e357": [
+        {
+            "text": "obEnnst.",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "obEnnst."
+            ]
+        }
+    ],
+    "h412_qdb-d1e391": [],
+    "h412_qdb-d1e416": [],
+    "h412_qdb-d1e464": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e516": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e541": [],
+    "h412_qdb-d1e564": [],
+    "h412_qdb-d1e597": [],
+    "h412_qdb-d1e618": [],
+    "h412_qdb-d1e639": [],
+    "h412_qdb-d1e666": [],
+    "h412_qdb-d1e716": [
+        {
+            "text": "Wallern",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Wallern"
+            ]
+        }
+    ],
+    "h412_qdb-d1e741": [
+        {
+            "text": "Birkenhaid, Eisenstein",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Birkenhaid, Eisenstein"
+            ]
+        }
+    ],
+    "h412_qdb-d1e766": [],
+    "h412_qdb-d1e794": [],
+    "h412_qdb-d1e819": [],
+    "h412_qdb-d1e853": [
+        {
+            "text": "Mischdf. Slwk. [wohnh. Grulich Tschech.]",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Mischdf. Slwk. [wohnh. Grulich Tschech.]"
+            ]
+        }
+    ],
+    "h412_qdb-d1e905": [],
+    "h412_qdb-d1e937": [],
+    "h412_qdb-d1e967": [],
+    "h412_qdb-d1e992": [
+        {
+            "text": "Velt.",
+            "type": "geo",
+            "corresp": "this:LT2",
+            "placeName": [
+                "Velt."
+            ]
+        },
+        {
+            "text": "Velt.",
+            "type": "geo",
+            "corresp": "this:LT3",
+            "placeName": [
+                "Velt."
+            ]
+        },
+        {
+            "text": "Velt.",
+            "type": "geo",
+            "corresp": "this:LT4",
+            "placeName": [
+                "Velt."
+            ]
+        }
+    ],
+    "h412_qdb-d1e1034": [],
+    "h412_qdb-d1e1059": [],
+    "h412_qdb-d1e1088": [],
+    "h412_qdb-d1e1109": [],
+    "h412_qdb-d1e1139": [],
+    "h412_qdb-d1e1187": [],
+    "h412_qdb-d1e1216": [],
+    "h412_qdb-d1e1239": [],
+    "h412_qdb-d1e1266": [],
+    "h412_qdb-d1e1391": [],
+    "h412_qdb-d1e1416": [
+        {
+            "text": "Aschenberg",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Aschenberg"
+            ]
+        }
+    ],
+    "h412_qdb-d1e1441": [],
+    "h412_qdb-d1e1585": [],
+    "h412_qdb-d1e1608": [],
+    "h412_qdb-d1e1635": [],
+    "h412_qdb-d1e1662": [],
+    "h412_qdb-d1e1703": [
+        {
+            "text": "Wadetstift SBö. [2o/2.]",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Wadetstift SBö. [2o/2.]"
+            ]
+        }
+    ],
+    "h412_qdb-d1e1728": [],
+    "h412_qdb-d1e1770": [],
+    "h412_qdb-d1e1804": [
+        {
+            "text": "Marchfd.:VUMB:NÖ",
+            "type": "geo",
+            "corresp": "this:ZO",
+            "id": "tu-115841.8",
+            "placeName": [
+                "Marchfd.:VUMB:NÖ"
+            ]
+        }
+    ],
+    "h412_qdb-d1e1904": [],
+    "h412_qdb-d1e1934": [],
+    "h412_qdb-d1e1961": [],
+    "h412_qdb-d1e1984": [],
+    "h412_qdb-d1e2007": [
+        {
+            "text": "Gr.Olkowitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Olkowitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e2030": [],
+    "h412_qdb-d1e2054": [],
+    "h412_qdb-d1e2077": [],
+    "h412_qdb-d1e2100": [],
+    "h412_qdb-d1e2123": [],
+    "h412_qdb-d1e2146": [],
+    "h412_qdb-d1e2171": [],
+    "h412_qdb-d1e2198": [],
+    "h412_qdb-d1e2223": [],
+    "h412_qdb-d1e2288": [],
+    "h412_qdb-d1e2318": [],
+    "h412_qdb-d1e2345": [],
+    "h412_qdb-d1e2379": [],
+    "h412_qdb-d1e2420": [],
+    "h412_qdb-d1e2443": [],
+    "h412_qdb-d1e2489": [],
+    "h412_qdb-d1e2516": [],
+    "h412_qdb-d1e2538": [],
+    "h412_qdb-d1e2561": [],
+    "h412_qdb-d1e2589": [],
+    "h412_qdb-d1e2612": [],
+    "h412_qdb-d1e2635": [],
+    "h412_qdb-d1e2658": [],
+    "h412_qdb-d1e2681": [],
+    "h412_qdb-d1e2704": [],
+    "h412_qdb-d1e2727": [],
+    "h412_qdb-d1e2750": [],
+    "h412_qdb-d1e2773": [],
+    "h412_qdb-d1e2798": [],
+    "h412_qdb-d1e2821": [],
+    "h412_qdb-d1e2845": [],
+    "h412_qdb-d1e2872": [],
+    "h412_qdb-d1e2897": [],
+    "h412_qdb-d1e2922": [],
+    "h412_qdb-d1e2981": [],
+    "h412_qdb-d1e3015": [],
+    "h412_qdb-d1e3040": [],
+    "h412_qdb-d1e3063": [],
+    "h412_qdb-d1e3159": [
+        {
+            "text": "SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e3188": [
+        {
+            "text": "SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e3241": [],
+    "h412_qdb-d1e3264": [],
+    "h412_qdb-d1e3306": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e3333": [],
+    "h412_qdb-d1e3356": [],
+    "h412_qdb-d1e3382": [],
+    "h412_qdb-d1e3414": [],
+    "h412_qdb-d1e3435": [],
+    "h412_qdb-d1e3455": [],
+    "h412_qdb-d1e3491": [],
+    "h412_qdb-d1e3518": [],
+    "h412_qdb-d1e3539": [
+        {
+            "text": "Tisch., SI in It.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tisch., SI in It."
+            ]
+        }
+    ],
+    "h412_qdb-d1e3564": [],
+    "h412_qdb-d1e3593": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e3616": [
+        {
+            "text": "Weibern OÖ.",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Weibern OÖ."
+            ]
+        }
+    ],
+    "h412_qdb-d1e3645": [],
+    "h412_qdb-d1e3670": [],
+    "h412_qdb-d1e3695": [],
+    "h412_qdb-d1e3721": [],
+    "h412_qdb-d1e3746": [],
+    "h412_qdb-d1e3771": [],
+    "h412_qdb-d1e3798": [],
+    "h412_qdb-d1e3821": [
+        {
+            "text": "SI Zarz (Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Zarz (Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e3869": [],
+    "h412_qdb-d1e3894": [],
+    "h412_qdb-d1e3987": [],
+    "h412_qdb-d1e4012": [],
+    "h412_qdb-d1e4037": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e4067": [],
+    "h412_qdb-d1e4092": [],
+    "h412_qdb-d1e4117": [],
+    "h412_qdb-d1e4142": [
+        {
+            "text": "Kumrowitz Brünn (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Kumrowitz Brünn (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e4183": [],
+    "h412_qdb-d1e4206": [],
+    "h412_qdb-d1e4233": [],
+    "h412_qdb-d1e4259": [],
+    "h412_qdb-d1e4312": [],
+    "h412_qdb-d1e4339": [],
+    "h412_qdb-d1e4364": [],
+    "h412_qdb-d1e4417": [],
+    "h412_qdb-d1e4442": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e4468": [],
+    "h412_qdb-d1e4531": [],
+    "h412_qdb-d1e4552": [],
+    "h412_qdb-d1e4579": [],
+    "h412_qdb-d1e4606": [],
+    "h412_qdb-d1e4658": [],
+    "h412_qdb-d1e4722": [
+        {
+            "text": "Itzl.<certainty assertedValue=\"uncertain\" locus=\"value\"/>",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Itzl.<certainty assertedValue=\"uncertain\" locus=\"value\"/>"
+            ]
+        }
+    ],
+    "h412_qdb-d1e4750": [
+        {
+            "text": "Haid, Pfraumberg",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Haid, Pfraumberg"
+            ]
+        }
+    ],
+    "h412_qdb-d1e4782": [
+        {
+            "text": "Sigmundburg",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Sigmundburg"
+            ]
+        }
+    ],
+    "h412_qdb-d1e4841": [],
+    "h412_qdb-d1e4871": [
+        {
+            "text": "Poisdorf",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Poisdorf"
+            ]
+        }
+    ],
+    "h412_qdb-d1e4898": [],
+    "h412_qdb-d1e4921": [],
+    "h412_qdb-d1e4955": [],
+    "h412_qdb-d1e4981": [],
+    "h412_qdb-d1e5006": [],
+    "h412_qdb-d1e5029": [],
+    "h412_qdb-d1e5056": [],
+    "h412_qdb-d1e5081": [],
+    "h412_qdb-d1e5116": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e5152": [],
+    "h412_qdb-d1e5182": [],
+    "h412_qdb-d1e5207": [],
+    "h412_qdb-d1e5263": [
+        {
+            "text": "Rosent. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosent. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e5295": [],
+    "h412_qdb-d1e5320": [],
+    "h412_qdb-d1e5343": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e5381": [],
+    "h412_qdb-d1e5415": [],
+    "h412_qdb-d1e5450": [],
+    "h412_qdb-d1e5475": [],
+    "h412_qdb-d1e5500": [],
+    "h412_qdb-d1e5525": [],
+    "h412_qdb-d1e5548": [],
+    "h412_qdb-d1e5582": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e5620": [],
+    "h412_qdb-d1e5654": [],
+    "h412_qdb-d1e5684": [],
+    "h412_qdb-d1e5707": [],
+    "h412_qdb-d1e5737": [],
+    "h412_qdb-d1e5772": [],
+    "h412_qdb-d1e5804": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e5827": [],
+    "h412_qdb-d1e5850": [],
+    "h412_qdb-d1e5877": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e5911": [],
+    "h412_qdb-d1e5936": [],
+    "h412_qdb-d1e5972": [],
+    "h412_qdb-d1e5997": [],
+    "h412_qdb-d1e6018": [],
+    "h412_qdb-d1e6043": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e6082": [],
+    "h412_qdb-d1e6107": [
+        {
+            "text": "Lus.",
+            "type": "geo",
+            "corresp": "this:LT2",
+            "placeName": [
+                "Lus."
+            ]
+        },
+        {
+            "text": "Tirol",
+            "type": "geo",
+            "corresp": "this:LT3",
+            "placeName": [
+                "Tirol"
+            ]
+        }
+    ],
+    "h412_qdb-d1e6195": [
+        {
+            "text": "Ga",
+            "type": "geo",
+            "corresp": "this:LT2",
+            "placeName": [
+                "Ga"
+            ]
+        },
+        {
+            "text": "Bi",
+            "type": "geo",
+            "corresp": "this:LT3",
+            "placeName": [
+                "Bi"
+            ]
+        },
+        {
+            "text": "DSch",
+            "type": "geo",
+            "corresp": "this:LT4",
+            "placeName": [
+                "DSch"
+            ]
+        }
+    ],
+    "h412_qdb-d1e6238": [],
+    "h412_qdb-d1e6262": [],
+    "h412_qdb-d1e6360": [],
+    "h412_qdb-d1e6388": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e6413": [],
+    "h412_qdb-d1e6459": [],
+    "h412_qdb-d1e6484": [],
+    "h412_qdb-d1e6513": [],
+    "h412_qdb-d1e6569": [],
+    "h412_qdb-d1e6592": [],
+    "h412_qdb-d1e6615": [],
+    "h412_qdb-d1e6650": [],
+    "h412_qdb-d1e6675": [],
+    "h412_qdb-d1e6722": [
+        {
+            "text": "SI Zahre (It.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Zahre (It.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e6745": [],
+    "h412_qdb-d1e6768": [
+        {
+            "text": "Tisch., SI in It.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tisch., SI in It."
+            ]
+        }
+    ],
+    "h412_qdb-d1e6791": [
+        {
+            "text": "Tisch., SI in It.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tisch., SI in It."
+            ]
+        }
+    ],
+    "h412_qdb-d1e6814": [],
+    "h412_qdb-d1e6842": [
+        {
+            "text": "Plan Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plan Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e6879": [],
+    "h412_qdb-d1e6899": [],
+    "h412_qdb-d1e7106": [],
+    "h412_qdb-d1e7129": [],
+    "h412_qdb-d1e7192": [],
+    "h412_qdb-d1e7219": [],
+    "h412_qdb-d1e7246": [],
+    "h412_qdb-d1e7271": [],
+    "h412_qdb-d1e7323": [],
+    "h412_qdb-d1e7387": [],
+    "h412_qdb-d1e7412": [],
+    "h412_qdb-d1e7442": [],
+    "h412_qdb-d1e7464": [],
+    "h412_qdb-d1e7487": [],
+    "h412_qdb-d1e7514": [],
+    "h412_qdb-d1e7541": [],
+    "h412_qdb-d1e7564": [],
+    "h412_qdb-d1e7588": [],
+    "h412_qdb-d1e7615": [],
+    "h412_qdb-d1e7640": [],
+    "h412_qdb-d1e7661": [],
+    "h412_qdb-d1e7686": [],
+    "h412_qdb-d1e7716": [
+        {
+            "text": "SI Pladen (It.) ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Pladen (It.) ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e7739": [],
+    "h412_qdb-d1e7769": [],
+    "h412_qdb-d1e7794": [],
+    "h412_qdb-d1e7822": [],
+    "h412_qdb-d1e7845": [],
+    "h412_qdb-d1e7873": [],
+    "h412_qdb-d1e7896": [],
+    "h412_qdb-d1e7924": [],
+    "h412_qdb-d1e7954": [],
+    "h412_qdb-d1e7977": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e8002": [],
+    "h412_qdb-d1e8027": [],
+    "h412_qdb-d1e8052": [],
+    "h412_qdb-d1e8082": [],
+    "h412_qdb-d1e8109": [],
+    "h412_qdb-d1e8132": [],
+    "h412_qdb-d1e8160": [],
+    "h412_qdb-d1e8185": [],
+    "h412_qdb-d1e8208": [],
+    "h412_qdb-d1e8245": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e8270": [],
+    "h412_qdb-d1e8295": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e8320": [
+        {
+            "text": "Dr <certainty assertedValue=\"uncertain\" locus=\"value\"/>",
+            "type": "geo",
+            "corresp": "this:LT1",
+            "placeName": [
+                "Dr <certainty assertedValue=\"uncertain\" locus=\"value\"/>"
+            ]
+        },
+        {
+            "text": "Wa",
+            "type": "geo",
+            "corresp": "this:LT2",
+            "placeName": [
+                "Wa"
+            ]
+        }
+    ],
+    "h412_qdb-d1e8383": [],
+    "h412_qdb-d1e8408": [],
+    "h412_qdb-d1e8455": [],
+    "h412_qdb-d1e8480": [],
+    "h412_qdb-d1e8532": [],
+    "h412_qdb-d1e8555": [],
+    "h412_qdb-d1e8580": [],
+    "h412_qdb-d1e8605": [],
+    "h412_qdb-d1e8630": [],
+    "h412_qdb-d1e8655": [],
+    "h412_qdb-d1e8677": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h412_qdb-d1e8707": [],
+    "h412_qdb-d1e8733": [
+        {
+            "text": "in Oberösterreich",
+            "type": "geo",
+            "corresp": "this:LT1",
+            "placeName": [
+                "in Oberösterreich"
+            ]
+        }
+    ],
+    "h412_qdb-d1e8786": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e8836": [],
+    "h412_qdb-d1e8887": [],
+    "h412_qdb-d1e8912": [],
+    "h412_qdb-d1e8939": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e8964": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e8989": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e9015": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e9086": [],
+    "h412_qdb-d1e9111": [],
+    "h412_qdb-d1e9141": [],
+    "h412_qdb-d1e9166": [],
+    "h412_qdb-d1e9196": [],
+    "h412_qdb-d1e9244": [],
+    "h412_qdb-d1e9265": [],
+    "h412_qdb-d1e9291": [],
+    "h412_qdb-d1e9316": [],
+    "h412_qdb-d1e9341": [],
+    "h412_qdb-d1e9366": [],
+    "h412_qdb-d1e9452": [],
+    "h412_qdb-d1e9475": [],
+    "h412_qdb-d1e9498": [],
+    "h412_qdb-d1e9521": [],
+    "h412_qdb-d1e9547": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e9570": [],
+    "h412_qdb-d1e9595": [],
+    "h412_qdb-d1e9618": [],
+    "h412_qdb-d1e9675": [],
+    "h412_qdb-d1e9700": [],
+    "h412_qdb-d1e9725": [],
+    "h412_qdb-d1e9771": [],
+    "h412_qdb-d1e9796": [],
+    "h412_qdb-d1e9822": [],
+    "h412_qdb-d1e9845": [],
+    "h412_qdb-d1e9872": [],
+    "h412_qdb-d1e9895": [],
+    "h412_qdb-d1e9920": [],
+    "h412_qdb-d1e9943": [],
+    "h412_qdb-d1e9966": [],
+    "h412_qdb-d1e10009": [],
+    "h412_qdb-d1e10032": [],
+    "h412_qdb-d1e10095": [],
+    "h412_qdb-d1e10131": [],
+    "h412_qdb-d1e10174": [],
+    "h412_qdb-d1e10197": [],
+    "h412_qdb-d1e10220": [],
+    "h412_qdb-d1e10243": [],
+    "h412_qdb-d1e10268": [],
+    "h412_qdb-d1e10291": [],
+    "h412_qdb-d1e10339": [],
+    "h412_qdb-d1e10362": [],
+    "h412_qdb-d1e10387": [],
+    "h412_qdb-d1e10410": [],
+    "h412_qdb-d1e10458": [],
+    "h412_qdb-d1e10502": [],
+    "h412_qdb-d1e10531": [],
+    "h412_qdb-d1e10575": [],
+    "h412_qdb-d1e10637": [],
+    "h412_qdb-d1e10678": [],
+    "h412_qdb-d1e10701": [],
+    "h412_qdb-d1e10749": [],
+    "h412_qdb-d1e10774": [],
+    "h412_qdb-d1e10797": [],
+    "h412_qdb-d1e10823": [],
+    "h412_qdb-d1e10892": [],
+    "h412_qdb-d1e10970": [],
+    "h412_qdb-d1e10997": [],
+    "h412_qdb-d1e11022": [],
+    "h412_qdb-d1e11041": [],
+    "h412_qdb-d1e11066": [],
+    "h412_qdb-d1e11090": [],
+    "h412_qdb-d1e11113": [],
+    "h412_qdb-d1e11156": [],
+    "h412_qdb-d1e11179": [],
+    "h412_qdb-d1e11202": [],
+    "h412_qdb-d1e11227": [
+        {
+            "text": "Lagau SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Lagau SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e11250": [],
+    "h412_qdb-d1e11275": [],
+    "h412_qdb-d1e11298": [],
+    "h412_qdb-d1e11327": [],
+    "h412_qdb-d1e11355": [],
+    "h412_qdb-d1e11382": [],
+    "h412_qdb-d1e11412": [],
+    "h412_qdb-d1e11435": [],
+    "h412_qdb-d1e11458": [],
+    "h412_qdb-d1e11504": [],
+    "h412_qdb-d1e11567": [],
+    "h412_qdb-d1e11595": [],
+    "h412_qdb-d1e11621": [],
+    "h412_qdb-d1e11646": [],
+    "h412_qdb-d1e11671": [],
+    "h412_qdb-d1e11726": [],
+    "h412_qdb-d1e11751": [],
+    "h412_qdb-d1e11823": [],
+    "h412_qdb-d1e11855": [],
+    "h412_qdb-d1e11887": [],
+    "h412_qdb-d1e11965": [],
+    "h412_qdb-d1e12010": [],
+    "h412_qdb-d1e12035": [],
+    "h412_qdb-d1e12060": [],
+    "h412_qdb-d1e12106": [
+        {
+            "text": "Oberplan BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Oberplan BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e12212": [],
+    "h412_qdb-d1e12257": [],
+    "h412_qdb-d1e12311": [],
+    "h412_qdb-d1e12336": [],
+    "h412_qdb-d1e12428": [],
+    "h412_qdb-d1e12499": [],
+    "h412_qdb-d1e12522": [],
+    "h412_qdb-d1e12568": [],
+    "h412_qdb-d1e12593": [],
+    "h412_qdb-d1e12618": [],
+    "h412_qdb-d1e12643": [],
+    "h412_qdb-d1e12668": [],
+    "h412_qdb-d1e12700": [],
+    "h412_qdb-d1e12726": [],
+    "h412_qdb-d1e12751": [],
+    "h412_qdb-d1e12774": [],
+    "h412_qdb-d1e12797": [],
+    "h412_qdb-d1e12838": [],
+    "h412_qdb-d1e12859": [],
+    "h412_qdb-d1e12890": [
+        {
+            "text": "Kaplitz SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Kaplitz SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e12913": [],
+    "h412_qdb-d1e12936": [],
+    "h412_qdb-d1e12964": [],
+    "h412_qdb-d1e12990": [],
+    "h412_qdb-d1e13039": [],
+    "h412_qdb-d1e13064": [],
+    "h412_qdb-d1e13106": [],
+    "h412_qdb-d1e13133": [],
+    "h412_qdb-d1e13161": [],
+    "h412_qdb-d1e13189": [],
+    "h412_qdb-d1e13218": [],
+    "h412_qdb-d1e13243": [],
+    "h412_qdb-d1e13268": [],
+    "h412_qdb-d1e13294": [],
+    "h412_qdb-d1e13317": [],
+    "h412_qdb-d1e13344": [],
+    "h412_qdb-d1e13369": [],
+    "h412_qdb-d1e13392": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e13415": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e13440": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e13470": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e13495": [],
+    "h412_qdb-d1e13528": [],
+    "h412_qdb-d1e13580": [],
+    "h412_qdb-d1e13605": [],
+    "h412_qdb-d1e13637": [],
+    "h412_qdb-d1e13663": [],
+    "h412_qdb-d1e13686": [],
+    "h412_qdb-d1e13713": [
+        {
+            "text": "Gr. Lobming",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Gr. Lobming"
+            ]
+        }
+    ],
+    "h412_qdb-d1e13740": [],
+    "h412_qdb-d1e13796": [],
+    "h412_qdb-d1e13819": [],
+    "h412_qdb-d1e13842": [],
+    "h412_qdb-d1e13866": [],
+    "h412_qdb-d1e13894": [],
+    "h412_qdb-d1e13919": [],
+    "h412_qdb-d1e13942": [],
+    "h412_qdb-d1e13969": [],
+    "h412_qdb-d1e13996": [],
+    "h412_qdb-d1e14021": [],
+    "h412_qdb-d1e14044": [],
+    "h412_qdb-d1e14069": [],
+    "h412_qdb-d1e14092": [],
+    "h412_qdb-d1e14116": [
+        {
+            "text": "SI Pladen (It.) ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Pladen (It.) ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e14144": [],
+    "h412_qdb-d1e14174": [],
+    "h412_qdb-d1e14224": [],
+    "h412_qdb-d1e14247": [],
+    "h412_qdb-d1e14276": [],
+    "h412_qdb-d1e14298": [],
+    "h412_qdb-d1e14321": [],
+    "h412_qdb-d1e14346": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e14371": [],
+    "h412_qdb-d1e14396": [
+        {
+            "text": "Rosent. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosent. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e14428": [],
+    "h412_qdb-d1e14458": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e14483": [],
+    "h412_qdb-d1e14508": [],
+    "h412_qdb-d1e14537": [],
+    "h412_qdb-d1e14567": [],
+    "h412_qdb-d1e14590": [
+        {
+            "text": "SI Pladen (It.) ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Pladen (It.) ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e14613": [],
+    "h412_qdb-d1e14640": [],
+    "h412_qdb-d1e14691": [],
+    "h412_qdb-d1e14719": [],
+    "h412_qdb-d1e14748": [],
+    "h412_qdb-d1e14769": [],
+    "h412_qdb-d1e14794": [],
+    "h412_qdb-d1e14826": [],
+    "h412_qdb-d1e14851": [],
+    "h412_qdb-d1e14874": [],
+    "h412_qdb-d1e14897": [],
+    "h412_qdb-d1e14924": [],
+    "h412_qdb-d1e14949": [],
+    "h412_qdb-d1e14974": [],
+    "h412_qdb-d1e14996": [],
+    "h412_qdb-d1e15023": [],
+    "h412_qdb-d1e15048": [],
+    "h412_qdb-d1e15074": [],
+    "h412_qdb-d1e15097": [],
+    "h412_qdb-d1e15120": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e15145": [],
+    "h412_qdb-d1e15171": [],
+    "h412_qdb-d1e15196": [],
+    "h412_qdb-d1e15219": [],
+    "h412_qdb-d1e15252": [],
+    "h412_qdb-d1e15276": [],
+    "h412_qdb-d1e15303": [],
+    "h412_qdb-d1e15330": [],
+    "h412_qdb-d1e15355": [],
+    "h412_qdb-d1e15380": [],
+    "h412_qdb-d1e15403": [],
+    "h412_qdb-d1e15428": [],
+    "h412_qdb-d1e15451": [],
+    "h412_qdb-d1e15474": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e15499": [],
+    "h412_qdb-d1e15522": [],
+    "h412_qdb-d1e15548": [],
+    "h412_qdb-d1e15573": [],
+    "h412_qdb-d1e15596": [],
+    "h412_qdb-d1e15621": [],
+    "h412_qdb-d1e15646": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e15669": [],
+    "h412_qdb-d1e15694": [],
+    "h412_qdb-d1e15719": [],
+    "h412_qdb-d1e15744": [],
+    "h412_qdb-d1e15771": [],
+    "h412_qdb-d1e15794": [],
+    "h412_qdb-d1e15820": [
+        {
+            "text": "Rosent. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosent. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e15845": [],
+    "h412_qdb-d1e15870": [],
+    "h412_qdb-d1e15893": [],
+    "h412_qdb-d1e15938": [],
+    "h412_qdb-d1e15963": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e15988": [],
+    "h412_qdb-d1e16013": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e16043": [],
+    "h412_qdb-d1e16068": [],
+    "h412_qdb-d1e16094": [],
+    "h412_qdb-d1e16119": [],
+    "h412_qdb-d1e16144": [],
+    "h412_qdb-d1e16169": [],
+    "h412_qdb-d1e16194": [],
+    "h412_qdb-d1e16219": [],
+    "h412_qdb-d1e16244": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e16274": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e16308": [],
+    "h412_qdb-d1e16333": [],
+    "h412_qdb-d1e16381": [],
+    "h412_qdb-d1e16406": [],
+    "h412_qdb-d1e16429": [],
+    "h412_qdb-d1e16479": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e16504": [],
+    "h412_qdb-d1e16529": [],
+    "h412_qdb-d1e16552": [],
+    "h412_qdb-d1e16577": [],
+    "h412_qdb-d1e16602": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e16627": [],
+    "h412_qdb-d1e16658": [],
+    "h412_qdb-d1e16706": [],
+    "h412_qdb-d1e16731": [],
+    "h412_qdb-d1e16756": [],
+    "h412_qdb-d1e16781": [],
+    "h412_qdb-d1e16806": [],
+    "h412_qdb-d1e16831": [],
+    "h412_qdb-d1e16856": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e16881": [],
+    "h412_qdb-d1e16906": [],
+    "h412_qdb-d1e16932": [],
+    "h412_qdb-d1e16957": [],
+    "h412_qdb-d1e16982": [],
+    "h412_qdb-d1e17007": [],
+    "h412_qdb-d1e17036": [],
+    "h412_qdb-d1e17061": [],
+    "h412_qdb-d1e17086": [],
+    "h412_qdb-d1e17136": [],
+    "h412_qdb-d1e17161": [],
+    "h412_qdb-d1e17184": [],
+    "h412_qdb-d1e17235": [
+        {
+            "text": "Rosent. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosent. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e17260": [],
+    "h412_qdb-d1e17285": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e17310": [],
+    "h412_qdb-d1e17335": [],
+    "h412_qdb-d1e17358": [],
+    "h412_qdb-d1e17383": [],
+    "h412_qdb-d1e17408": [],
+    "h412_qdb-d1e17454": [],
+    "h412_qdb-d1e17480": [],
+    "h412_qdb-d1e17503": [],
+    "h412_qdb-d1e17554": [],
+    "h412_qdb-d1e17584": [],
+    "h412_qdb-d1e17609": [],
+    "h412_qdb-d1e17634": [],
+    "h412_qdb-d1e17660": [],
+    "h412_qdb-d1e17683": [],
+    "h412_qdb-d1e17708": [],
+    "h412_qdb-d1e17732": [],
+    "h412_qdb-d1e17765": [],
+    "h412_qdb-d1e17792": [],
+    "h412_qdb-d1e17817": [],
+    "h412_qdb-d1e17849": [],
+    "h412_qdb-d1e17874": [],
+    "h412_qdb-d1e17901": [],
+    "h412_qdb-d1e17956": [],
+    "h412_qdb-d1e17988": [],
+    "h412_qdb-d1e18015": [],
+    "h412_qdb-d1e18042": [],
+    "h412_qdb-d1e18068": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e18093": [],
+    "h412_qdb-d1e18118": [],
+    "h412_qdb-d1e18141": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e18166": [],
+    "h412_qdb-d1e18191": [],
+    "h412_qdb-d1e18216": [],
+    "h412_qdb-d1e18256": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e18281": [],
+    "h412_qdb-d1e18306": [],
+    "h412_qdb-d1e18331": [],
+    "h412_qdb-d1e18357": [],
+    "h412_qdb-d1e18380": [
+        {
+            "text": "Marb-g. Slow.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Marb-g. Slow."
+            ]
+        }
+    ],
+    "h412_qdb-d1e18403": [],
+    "h412_qdb-d1e18426": [],
+    "h412_qdb-d1e18457": [],
+    "h412_qdb-d1e18485": [],
+    "h412_qdb-d1e18510": [],
+    "h412_qdb-d1e18533": [],
+    "h412_qdb-d1e18556": [],
+    "h412_qdb-d1e18581": [],
+    "h412_qdb-d1e18606": [],
+    "h412_qdb-d1e18652": [],
+    "h412_qdb-d1e18677": [],
+    "h412_qdb-d1e18698": [],
+    "h412_qdb-d1e18721": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e18752": [],
+    "h412_qdb-d1e18779": [],
+    "h412_qdb-d1e18802": [],
+    "h412_qdb-d1e18847": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e18870": [],
+    "h412_qdb-d1e18896": [
+        {
+            "text": "Rosent. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosent. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e18941": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e18966": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e18986": [],
+    "h412_qdb-d1e19009": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e19041": [],
+    "h412_qdb-d1e19068": [],
+    "h412_qdb-d1e19113": [],
+    "h412_qdb-d1e19136": [],
+    "h412_qdb-d1e19164": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e19202": [],
+    "h412_qdb-d1e19225": [],
+    "h412_qdb-d1e19248": [],
+    "h412_qdb-d1e19294": [],
+    "h412_qdb-d1e19319": [
+        {
+            "text": "Kraiwiesen",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Kraiwiesen"
+            ]
+        }
+    ],
+    "h412_qdb-d1e19344": [],
+    "h412_qdb-d1e19391": [],
+    "h412_qdb-d1e19440": [],
+    "h412_qdb-d1e19467": [],
+    "h412_qdb-d1e19490": [],
+    "h412_qdb-d1e19517": [],
+    "h412_qdb-d1e19540": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e19563": [],
+    "h412_qdb-d1e19590": [],
+    "h412_qdb-d1e19615": [],
+    "h412_qdb-d1e19640": [],
+    "h412_qdb-d1e19663": [],
+    "h412_qdb-d1e19686": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e19712": [],
+    "h412_qdb-d1e19737": [],
+    "h412_qdb-d1e19759": [],
+    "h412_qdb-d1e19786": [],
+    "h412_qdb-d1e19815": [],
+    "h412_qdb-d1e19838": [],
+    "h412_qdb-d1e19865": [],
+    "h412_qdb-d1e19890": [],
+    "h412_qdb-d1e19915": [],
+    "h412_qdb-d1e19940": [],
+    "h412_qdb-d1e19965": [],
+    "h412_qdb-d1e19993": [],
+    "h412_qdb-d1e20018": [
+        {
+            "text": "Wadetstift SBö. [2o/2.]",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Wadetstift SBö. [2o/2.]"
+            ]
+        }
+    ],
+    "h412_qdb-d1e20061": [],
+    "h412_qdb-d1e20087": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e20112": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e20156": [],
+    "h412_qdb-d1e20181": [],
+    "h412_qdb-d1e20204": [
+        {
+            "text": "Kumrowitz Brünn (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Kumrowitz Brünn (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e20229": [],
+    "h412_qdb-d1e20254": [],
+    "h412_qdb-d1e20280": [],
+    "h412_qdb-d1e20307": [],
+    "h412_qdb-d1e20332": [],
+    "h412_qdb-d1e20364": [],
+    "h412_qdb-d1e20391": [],
+    "h412_qdb-d1e20416": [],
+    "h412_qdb-d1e20441": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e20464": [],
+    "h412_qdb-d1e20496": [
+        {
+            "text": "Wadetstift SBö. [2o/2.]",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Wadetstift SBö. [2o/2.]"
+            ]
+        }
+    ],
+    "h412_qdb-d1e20519": [],
+    "h412_qdb-d1e20542": [],
+    "h412_qdb-d1e20566": [],
+    "h412_qdb-d1e20591": [],
+    "h412_qdb-d1e20618": [],
+    "h412_qdb-d1e20643": [],
+    "h412_qdb-d1e20668": [],
+    "h412_qdb-d1e20693": [],
+    "h412_qdb-d1e20734": [],
+    "h412_qdb-d1e20759": [],
+    "h412_qdb-d1e20784": [],
+    "h412_qdb-d1e20811": [],
+    "h412_qdb-d1e20843": [],
+    "h412_qdb-d1e20870": [],
+    "h412_qdb-d1e20897": [],
+    "h412_qdb-d1e20922": [],
+    "h412_qdb-d1e20947": [],
+    "h412_qdb-d1e20974": [],
+    "h412_qdb-d1e20999": [],
+    "h412_qdb-d1e21022": [
+        {
+            "text": "SI Pladen (It.) ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Pladen (It.) ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e21070": [],
+    "h412_qdb-d1e21099": [],
+    "h412_qdb-d1e21123": [],
+    "h412_qdb-d1e21147": [],
+    "h412_qdb-d1e21176": [],
+    "h412_qdb-d1e21205": [],
+    "h412_qdb-d1e21230": [],
+    "h412_qdb-d1e21257": [],
+    "h412_qdb-d1e21280": [],
+    "h412_qdb-d1e21355": [],
+    "h412_qdb-d1e21422": [],
+    "h412_qdb-d1e21445": [
+        {
+            "text": "Weident. WRum.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Weident. WRum."
+            ]
+        }
+    ],
+    "h412_qdb-d1e21468": [],
+    "h412_qdb-d1e21500": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e21530": [],
+    "h412_qdb-d1e21555": [],
+    "h412_qdb-d1e21578": [],
+    "h412_qdb-d1e21601": [],
+    "h412_qdb-d1e21624": [],
+    "h412_qdb-d1e21668": [],
+    "h412_qdb-d1e21695": [],
+    "h412_qdb-d1e21720": [],
+    "h412_qdb-d1e21745": [],
+    "h412_qdb-d1e21772": [],
+    "h412_qdb-d1e21795": [],
+    "h412_qdb-d1e21818": [],
+    "h412_qdb-d1e21841": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e21866": [],
+    "h412_qdb-d1e21891": [],
+    "h412_qdb-d1e21938": [],
+    "h412_qdb-d1e21965": [
+        {
+            "text": "St. Veit",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "St. Veit"
+            ]
+        }
+    ],
+    "h412_qdb-d1e21989": [],
+    "h412_qdb-d1e22012": [
+        {
+            "text": "Prägarten",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Prägarten"
+            ]
+        }
+    ],
+    "h412_qdb-d1e22035": [],
+    "h412_qdb-d1e22060": [],
+    "h412_qdb-d1e22086": [],
+    "h412_qdb-d1e22144": [],
+    "h412_qdb-d1e22191": [],
+    "h412_qdb-d1e22219": [],
+    "h412_qdb-d1e22244": [],
+    "h412_qdb-d1e22267": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e22292": [],
+    "h412_qdb-d1e22343": [],
+    "h412_qdb-d1e22366": [],
+    "h412_qdb-d1e22387": [],
+    "h412_qdb-d1e22412": [],
+    "h412_qdb-d1e22456": [],
+    "h412_qdb-d1e22478": [],
+    "h412_qdb-d1e22499": [],
+    "h412_qdb-d1e22524": [],
+    "h412_qdb-d1e22554": [],
+    "h412_qdb-d1e22578": [],
+    "h412_qdb-d1e22623": [],
+    "h412_qdb-d1e22648": [],
+    "h412_qdb-d1e22671": [],
+    "h412_qdb-d1e22696": [],
+    "h412_qdb-d1e22740": [],
+    "h412_qdb-d1e22792": [],
+    "h412_qdb-d1e22817": [],
+    "h412_qdb-d1e22866": [],
+    "h412_qdb-d1e22893": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e22920": [],
+    "h412_qdb-d1e22952": [],
+    "h412_qdb-d1e22975": [],
+    "h412_qdb-d1e23002": [],
+    "h412_qdb-d1e23028": [],
+    "h412_qdb-d1e23097": [],
+    "h412_qdb-d1e23133": [],
+    "h412_qdb-d1e23163": [],
+    "h412_qdb-d1e23187": [],
+    "h412_qdb-d1e23210": [],
+    "h412_qdb-d1e23294": [],
+    "h412_qdb-d1e23324": [],
+    "h412_qdb-d1e23384": [
+        {
+            "text": "Mühlheim OÖ.",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Mühlheim OÖ."
+            ]
+        }
+    ],
+    "h412_qdb-d1e23411": [],
+    "h412_qdb-d1e23441": [],
+    "h412_qdb-d1e23466": [],
+    "h412_qdb-d1e23493": [],
+    "h412_qdb-d1e23518": [],
+    "h412_qdb-d1e23558": [],
+    "h412_qdb-d1e23588": [],
+    "h412_qdb-d1e23608": [],
+    "h412_qdb-d1e23635": [],
+    "h412_qdb-d1e23657": [],
+    "h412_qdb-d1e23679": [],
+    "h412_qdb-d1e23709": [],
+    "h412_qdb-d1e23743": [],
+    "h412_qdb-d1e23766": [],
+    "h412_qdb-d1e23795": [],
+    "h412_qdb-d1e23825": [],
+    "h412_qdb-d1e23848": [],
+    "h412_qdb-d1e23877": [
+        {
+            "text": "VUMB in NÖ ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "VUMB in NÖ ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e23902": [],
+    "h412_qdb-d1e23928": [],
+    "h412_qdb-d1e23951": [],
+    "h412_qdb-d1e23981": [],
+    "h412_qdb-d1e24008": [],
+    "h412_qdb-d1e24037": [],
+    "h412_qdb-d1e24064": [],
+    "h412_qdb-d1e24116": [],
+    "h412_qdb-d1e24164": [],
+    "h412_qdb-d1e24195": [],
+    "h412_qdb-d1e24220": [],
+    "h412_qdb-d1e24265": [],
+    "h412_qdb-d1e24288": [],
+    "h412_qdb-d1e24313": [],
+    "h412_qdb-d1e24338": [],
+    "h412_qdb-d1e24363": [],
+    "h412_qdb-d1e24388": [],
+    "h412_qdb-d1e24430": [],
+    "h412_qdb-d1e24543": [],
+    "h412_qdb-d1e24568": [],
+    "h412_qdb-d1e24593": [],
+    "h412_qdb-d1e24615": [],
+    "h412_qdb-d1e24665": [],
+    "h412_qdb-d1e24690": [],
+    "h412_qdb-d1e24722": [],
+    "h412_qdb-d1e24750": [],
+    "h412_qdb-d1e24780": [],
+    "h412_qdb-d1e24805": [],
+    "h412_qdb-d1e24830": [],
+    "h412_qdb-d1e24855": [],
+    "h412_qdb-d1e24880": [],
+    "h412_qdb-d1e24905": [],
+    "h412_qdb-d1e24930": [],
+    "h412_qdb-d1e24955": [],
+    "h412_qdb-d1e24980": [],
+    "h412_qdb-d1e25005": [],
+    "h412_qdb-d1e25036": [],
+    "h412_qdb-d1e25066": [],
+    "h412_qdb-d1e25091": [],
+    "h412_qdb-d1e25116": [],
+    "h412_qdb-d1e25141": [],
+    "h412_qdb-d1e25166": [],
+    "h412_qdb-d1e25191": [],
+    "h412_qdb-d1e25283": [],
+    "h412_qdb-d1e25309": [],
+    "h412_qdb-d1e25330": [],
+    "h412_qdb-d1e25355": [],
+    "h412_qdb-d1e25385": [],
+    "h412_qdb-d1e25405": [],
+    "h412_qdb-d1e25430": [],
+    "h412_qdb-d1e25473": [],
+    "h412_qdb-d1e25498": [],
+    "h412_qdb-d1e25525": [],
+    "h412_qdb-d1e25550": [],
+    "h412_qdb-d1e25576": [],
+    "h412_qdb-d1e25601": [],
+    "h412_qdb-d1e25631": [],
+    "h412_qdb-d1e25651": [
+        {
+            "text": "Frainspitz SMä. ## SammlerN?",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Frainspitz SMä. ## SammlerN?"
+            ]
+        }
+    ],
+    "h412_qdb-d1e25676": [],
+    "h412_qdb-d1e25699": [
+        {
+            "text": "swTraunv.:OÖ (1860)",
+            "type": "geo",
+            "corresp": "this:ZO",
+            "id": "tu-115977.18",
+            "placeName": [
+                "swTraunv.:OÖ (1860)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e25724": [],
+    "h412_qdb-d1e25749": [
+        {
+            "text": "St.Johann WUng.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "St.Johann WUng."
+            ]
+        }
+    ],
+    "h412_qdb-d1e25774": [
+        {
+            "text": "St.Johann WUng.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "St.Johann WUng."
+            ]
+        }
+    ],
+    "h412_qdb-d1e25798": [
+        {
+            "text": "St.Johann WUng.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "St.Johann WUng."
+            ]
+        }
+    ],
+    "h412_qdb-d1e25827": [],
+    "h412_qdb-d1e25851": [],
+    "h412_qdb-d1e25892": [],
+    "h412_qdb-d1e25917": [],
+    "h412_qdb-d1e25938": [],
+    "h412_qdb-d1e25961": [],
+    "h412_qdb-d1e25984": [],
+    "h412_qdb-d1e26007": [],
+    "h412_qdb-d1e26030": [],
+    "h412_qdb-d1e26078": [],
+    "h412_qdb-d1e26102": [],
+    "h412_qdb-d1e26131": [],
+    "h412_qdb-d1e26154": [],
+    "h412_qdb-d1e26174": [],
+    "h412_qdb-d1e26196": [],
+    "h412_qdb-d1e26219": [],
+    "h412_qdb-d1e26241": [],
+    "h412_qdb-d1e26264": [],
+    "h412_qdb-d1e26284": [],
+    "h412_qdb-d1e26309": [],
+    "h412_qdb-d1e26332": [],
+    "h412_qdb-d1e26356": [],
+    "h412_qdb-d1e26403": [],
+    "h412_qdb-d1e26447": [],
+    "h412_qdb-d1e26470": [],
+    "h412_qdb-d1e26513": [],
+    "h412_qdb-d1e26536": [],
+    "h412_qdb-d1e26559": [],
+    "h412_qdb-d1e26582": [],
+    "h412_qdb-d1e26606": [],
+    "h412_qdb-d1e26627": [],
+    "h412_qdb-d1e26677": [],
+    "h412_qdb-d1e26700": [],
+    "h412_qdb-d1e26748": [
+        {
+            "text": "Straden",
+            "type": "geo",
+            "corresp": "this:BD/LT1[2]",
+            "placeName": [
+                "Straden"
+            ]
+        }
+    ],
+    "h412_qdb-d1e26779": [],
+    "h412_qdb-d1e26802": [],
+    "h412_qdb-d1e26822": [],
+    "h412_qdb-d1e26847": [],
+    "h412_qdb-d1e26891": [],
+    "h412_qdb-d1e26914": [],
+    "h412_qdb-d1e26937": [],
+    "h412_qdb-d1e26966": [],
+    "h412_qdb-d1e26993": [],
+    "h412_qdb-d1e27016": [],
+    "h412_qdb-d1e27039": [],
+    "h412_qdb-d1e27101": [],
+    "h412_qdb-d1e27125": [],
+    "h412_qdb-d1e27148": [],
+    "h412_qdb-d1e27206": [],
+    "h412_qdb-d1e27229": [],
+    "h412_qdb-d1e27299": [],
+    "h412_qdb-d1e27322": [],
+    "h412_qdb-d1e27344": [],
+    "h412_qdb-d1e27368": [],
+    "h412_qdb-d1e27391": [],
+    "h412_qdb-d1e27414": [],
+    "h412_qdb-d1e27437": [],
+    "h412_qdb-d1e27493": [],
+    "h412_qdb-d1e27516": [],
+    "h412_qdb-d1e27539": [],
+    "h412_qdb-d1e27563": [],
+    "h412_qdb-d1e27613": [],
+    "h412_qdb-d1e27636": [],
+    "h412_qdb-d1e27659": [],
+    "h412_qdb-d1e27682": [],
+    "h412_qdb-d1e27762": [],
+    "h412_qdb-d1e27786": [],
+    "h412_qdb-d1e27836": [],
+    "h412_qdb-d1e27917": [],
+    "h412_qdb-d1e27940": [],
+    "h412_qdb-d1e27965": [],
+    "h412_qdb-d1e27988": [],
+    "h412_qdb-d1e28011": [],
+    "h412_qdb-d1e28052": [],
+    "h412_qdb-d1e28075": [],
+    "h412_qdb-d1e28108": [],
+    "h412_qdb-d1e28133": [],
+    "h412_qdb-d1e28153": [],
+    "h412_qdb-d1e28183": [],
+    "h412_qdb-d1e28208": [],
+    "h412_qdb-d1e28263": [],
+    "h412_qdb-d1e28288": [],
+    "h412_qdb-d1e28311": [],
+    "h412_qdb-d1e28334": [],
+    "h412_qdb-d1e28357": [],
+    "h412_qdb-d1e28388": [],
+    "h412_qdb-d1e28415": [],
+    "h412_qdb-d1e28514": [],
+    "h412_qdb-d1e28539": [],
+    "h412_qdb-d1e28562": [],
+    "h412_qdb-d1e28585": [],
+    "h412_qdb-d1e28618": [],
+    "h412_qdb-d1e28641": [],
+    "h412_qdb-d1e28667": [],
+    "h412_qdb-d1e28694": [],
+    "h412_qdb-d1e28716": [],
+    "h412_qdb-d1e28734": [],
+    "h412_qdb-d1e28768": [],
+    "h412_qdb-d1e28791": [],
+    "h412_qdb-d1e28822": [],
+    "h412_qdb-d1e28848": [],
+    "h412_qdb-d1e28875": [],
+    "h412_qdb-d1e28909": [],
+    "h412_qdb-d1e28935": [],
+    "h412_qdb-d1e28960": [],
+    "h412_qdb-d1e28987": [],
+    "h412_qdb-d1e29012": [],
+    "h412_qdb-d1e29037": [],
+    "h412_qdb-d1e29062": [],
+    "h412_qdb-d1e29085": [],
+    "h412_qdb-d1e29110": [],
+    "h412_qdb-d1e29133": [],
+    "h412_qdb-d1e29269": [],
+    "h412_qdb-d1e29415": [],
+    "h412_qdb-d1e29439": [],
+    "h412_qdb-d1e29464": [],
+    "h412_qdb-d1e29512": [],
+    "h412_qdb-d1e29535": [],
+    "h412_qdb-d1e29560": [],
+    "h412_qdb-d1e29583": [],
+    "h412_qdb-d1e29606": [],
+    "h412_qdb-d1e29631": [],
+    "h412_qdb-d1e29652": [],
+    "h412_qdb-d1e29677": [],
+    "h412_qdb-d1e29703": [],
+    "h412_qdb-d1e29743": [],
+    "h412_qdb-d1e29768": [],
+    "h412_qdb-d1e29797": [],
+    "h412_qdb-d1e29845": [],
+    "h412_qdb-d1e29868": [],
+    "h412_qdb-d1e29891": [],
+    "h412_qdb-d1e29916": [],
+    "h412_qdb-d1e29960": [],
+    "h412_qdb-d1e29986": [],
+    "h412_qdb-d1e30011": [],
+    "h412_qdb-d1e30045": [],
+    "h412_qdb-d1e30088": [],
+    "h412_qdb-d1e30125": [],
+    "h412_qdb-d1e30157": [],
+    "h412_qdb-d1e30180": [],
+    "h412_qdb-d1e30203": [],
+    "h412_qdb-d1e30226": [],
+    "h412_qdb-d1e30273": [],
+    "h412_qdb-d1e30296": [
+        {
+            "text": "VUMB in NÖ ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "VUMB in NÖ ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e30321": [],
+    "h412_qdb-d1e30360": [
+        {
+            "text": "SI Pladen (It.) ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Pladen (It.) ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e30408": [],
+    "h412_qdb-d1e30458": [
+        {
+            "text": "Fürstenhut",
+            "type": "geo",
+            "corresp": "this:LT1",
+            "placeName": [
+                "Fürstenhut"
+            ]
+        }
+    ],
+    "h412_qdb-d1e30483": [],
+    "h412_qdb-d1e30510": [
+        {
+            "text": "Schöllschitz Brünn (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Schöllschitz Brünn (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e30562": [],
+    "h412_qdb-d1e30596": [],
+    "h412_qdb-d1e30619": [],
+    "h412_qdb-d1e30655": [],
+    "h412_qdb-d1e30676": [
+        {
+            "text": "Marchfd.:VUMB:NÖ",
+            "type": "geo",
+            "corresp": "this:ZO",
+            "id": "tu-116005.59",
+            "placeName": [
+                "Marchfd.:VUMB:NÖ"
+            ]
+        }
+    ],
+    "h412_qdb-d1e30701": [],
+    "h412_qdb-d1e30725": [],
+    "h412_qdb-d1e30744": [
+        {
+            "text": "slow. (1894)",
+            "type": "geo",
+            "corresp": "this:ZO",
+            "id": "tu-116006.26",
+            "placeName": [
+                "slow. (1894)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e30772": [],
+    "h412_qdb-d1e30808": [],
+    "h412_qdb-d1e30837": [],
+    "h412_qdb-d1e30866": [],
+    "h412_qdb-d1e30905": [],
+    "h412_qdb-d1e30930": [],
+    "h412_qdb-d1e30955": [],
+    "h412_qdb-d1e31034": [],
+    "h412_qdb-d1e31087": [
+        {
+            "text": "Lesacht.:sObKä. bzw. Anschl.Geb.",
+            "type": "geo",
+            "corresp": "this:ZO",
+            "id": "tu-116008.16",
+            "placeName": [
+                "Lesacht.:sObKä. bzw. Anschl.Geb."
+            ]
+        }
+    ],
+    "h412_qdb-d1e31115": [],
+    "h412_qdb-d1e31138": [],
+    "h412_qdb-d1e31161": [],
+    "h412_qdb-d1e31188": [],
+    "h412_qdb-d1e31211": [],
+    "h412_qdb-d1e31236": [],
+    "h412_qdb-d1e31267": [],
+    "h412_qdb-d1e31294": [],
+    "h412_qdb-d1e31330": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e31371": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e31395": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e31418": [],
+    "h412_qdb-d1e31494": [],
+    "h412_qdb-d1e31559": [],
+    "h412_qdb-d1e31584": [],
+    "h412_qdb-d1e31607": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e31637": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e31657": [],
+    "h412_qdb-d1e31681": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e31710": [],
+    "h412_qdb-d1e31739": [],
+    "h412_qdb-d1e31762": [],
+    "h412_qdb-d1e31783": [],
+    "h412_qdb-d1e31806": [],
+    "h412_qdb-d1e31829": [],
+    "h412_qdb-d1e31873": [],
+    "h412_qdb-d1e31905": [],
+    "h412_qdb-d1e31935": [],
+    "h412_qdb-d1e31967": [
+        {
+            "text": "Tisch., SI in It.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tisch., SI in It."
+            ]
+        }
+    ],
+    "h412_qdb-d1e31990": [],
+    "h412_qdb-d1e32019": [
+        {
+            "text": "Tisch., SI in It.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tisch., SI in It."
+            ]
+        }
+    ],
+    "h412_qdb-d1e32046": [],
+    "h412_qdb-d1e32076": [],
+    "h412_qdb-d1e32104": [
+        {
+            "text": "Tisch., SI in It.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tisch., SI in It."
+            ]
+        }
+    ],
+    "h412_qdb-d1e32163": [],
+    "h412_qdb-d1e32186": [],
+    "h412_qdb-d1e32209": [],
+    "h412_qdb-d1e32260": [],
+    "h412_qdb-d1e32287": [],
+    "h412_qdb-d1e32310": [],
+    "h412_qdb-d1e32335": [],
+    "h412_qdb-d1e32490": [],
+    "h412_qdb-d1e32524": [],
+    "h412_qdb-d1e32554": [],
+    "h412_qdb-d1e32581": [],
+    "h412_qdb-d1e32620": [],
+    "h412_qdb-d1e32647": [],
+    "h412_qdb-d1e32700": [],
+    "h412_qdb-d1e32727": [],
+    "h412_qdb-d1e32752": [],
+    "h412_qdb-d1e32775": [],
+    "h412_qdb-d1e32800": [],
+    "h412_qdb-d1e32830": [],
+    "h412_qdb-d1e32856": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e32902": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e32958": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e33014": [],
+    "h412_qdb-d1e33039": [],
+    "h412_qdb-d1e33084": [
+        {
+            "text": "Rosent. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosent. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e33114": [],
+    "h412_qdb-d1e33137": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e33162": [],
+    "h412_qdb-d1e33196": [],
+    "h412_qdb-d1e33222": [],
+    "h412_qdb-d1e33252": [],
+    "h412_qdb-d1e33282": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e33316": [],
+    "h412_qdb-d1e33341": [],
+    "h412_qdb-d1e33366": [],
+    "h412_qdb-d1e33391": [],
+    "h412_qdb-d1e33416": [],
+    "h412_qdb-d1e33483": [],
+    "h412_qdb-d1e33506": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e33531": [],
+    "h412_qdb-d1e33557": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e33582": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e33618": [],
+    "h412_qdb-d1e33650": [],
+    "h412_qdb-d1e33675": [],
+    "h412_qdb-d1e33700": [],
+    "h412_qdb-d1e33725": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e33755": [],
+    "h412_qdb-d1e33780": [],
+    "h412_qdb-d1e33810": [],
+    "h412_qdb-d1e33848": [],
+    "h412_qdb-d1e33870": [],
+    "h412_qdb-d1e33897": [
+        {
+            "text": "Schöllschitz Brünn (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Schöllschitz Brünn (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e33922": [],
+    "h412_qdb-d1e33947": [
+        {
+            "text": "SI Zarz (Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Zarz (Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e33970": [],
+    "h412_qdb-d1e33995": [],
+    "h412_qdb-d1e34022": [],
+    "h412_qdb-d1e34047": [],
+    "h412_qdb-d1e34077": [],
+    "h412_qdb-d1e34100": [],
+    "h412_qdb-d1e34123": [],
+    "h412_qdb-d1e34168": [],
+    "h412_qdb-d1e34191": [],
+    "h412_qdb-d1e34218": [],
+    "h412_qdb-d1e34242": [],
+    "h412_qdb-d1e34266": [],
+    "h412_qdb-d1e34290": [],
+    "h412_qdb-d1e34314": [],
+    "h412_qdb-d1e34339": [],
+    "h412_qdb-d1e34364": [],
+    "h412_qdb-d1e34389": [],
+    "h412_qdb-d1e34417": [],
+    "h412_qdb-d1e34479": [],
+    "h412_qdb-d1e34527": [],
+    "h412_qdb-d1e34556": [],
+    "h412_qdb-d1e34577": [
+        {
+            "text": "Wall.",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Wall."
+            ]
+        }
+    ],
+    "h412_qdb-d1e34602": [],
+    "h412_qdb-d1e34627": [],
+    "h412_qdb-d1e34650": [],
+    "h412_qdb-d1e34673": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e34701": [],
+    "h412_qdb-d1e34726": [],
+    "h412_qdb-d1e34751": [],
+    "h412_qdb-d1e34776": [],
+    "h412_qdb-d1e34801": [
+        {
+            "text": "Rosent. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosent. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e34847": [],
+    "h412_qdb-d1e34892": [],
+    "h412_qdb-d1e34921": [],
+    "h412_qdb-d1e34944": [],
+    "h412_qdb-d1e34972": [],
+    "h412_qdb-d1e34995": [],
+    "h412_qdb-d1e35022": [],
+    "h412_qdb-d1e35071": [],
+    "h412_qdb-d1e35098": [],
+    "h412_qdb-d1e35132": [],
+    "h412_qdb-d1e35153": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e35178": [],
+    "h412_qdb-d1e35203": [],
+    "h412_qdb-d1e35230": [],
+    "h412_qdb-d1e35256": [],
+    "h412_qdb-d1e35281": [],
+    "h412_qdb-d1e35317": [],
+    "h412_qdb-d1e35342": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e35367": [],
+    "h412_qdb-d1e35409": [],
+    "h412_qdb-d1e35432": [],
+    "h412_qdb-d1e35466": [],
+    "h412_qdb-d1e35491": [],
+    "h412_qdb-d1e35518": [],
+    "h412_qdb-d1e35543": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e35571": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e35594": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e35617": [],
+    "h412_qdb-d1e35676": [],
+    "h412_qdb-d1e35701": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e35731": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e35758": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e35783": [],
+    "h412_qdb-d1e35806": [],
+    "h412_qdb-d1e35831": [],
+    "h412_qdb-d1e35857": [],
+    "h412_qdb-d1e35882": [],
+    "h412_qdb-d1e35909": [],
+    "h412_qdb-d1e35968": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e35995": [],
+    "h412_qdb-d1e36020": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e36062": [],
+    "h412_qdb-d1e36091": [],
+    "h412_qdb-d1e36111": [],
+    "h412_qdb-d1e36137": [
+        {
+            "text": "Mühlhm., Eggelsbg.",
+            "type": "geo",
+            "corresp": "this:KT1",
+            "placeName": [
+                "Mühlhm., Eggelsbg."
+            ]
+        }
+    ],
+    "h412_qdb-d1e36164": [],
+    "h412_qdb-d1e36189": [],
+    "h412_qdb-d1e36214": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36246": [],
+    "h412_qdb-d1e36271": [],
+    "h412_qdb-d1e36294": [],
+    "h412_qdb-d1e36319": [],
+    "h412_qdb-d1e36342": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36367": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36392": [],
+    "h412_qdb-d1e36418": [],
+    "h412_qdb-d1e36443": [],
+    "h412_qdb-d1e36470": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36495": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36520": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36569": [],
+    "h412_qdb-d1e36594": [],
+    "h412_qdb-d1e36619": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36644": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36666": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36721": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e36773": [],
+    "h412_qdb-d1e36798": [],
+    "h412_qdb-d1e36821": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e36851": [],
+    "h412_qdb-d1e36876": [],
+    "h412_qdb-d1e36901": [],
+    "h412_qdb-d1e36924": [],
+    "h412_qdb-d1e36951": [],
+    "h412_qdb-d1e36978": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e37004": [],
+    "h412_qdb-d1e37027": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e37052": [],
+    "h412_qdb-d1e37081": [],
+    "h412_qdb-d1e37106": [],
+    "h412_qdb-d1e37132": [],
+    "h412_qdb-d1e37157": [],
+    "h412_qdb-d1e37182": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e37216": [],
+    "h412_qdb-d1e37243": [],
+    "h412_qdb-d1e37268": [],
+    "h412_qdb-d1e37292": [],
+    "h412_qdb-d1e37319": [],
+    "h412_qdb-d1e37344": [],
+    "h412_qdb-d1e37365": [],
+    "h412_qdb-d1e37388": [],
+    "h412_qdb-d1e37413": [],
+    "h412_qdb-d1e37476": [
+        {
+            "text": "Schöllschitz Brünn (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Schöllschitz Brünn (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e37507": [],
+    "h412_qdb-d1e37530": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e37556": [],
+    "h412_qdb-d1e37581": [],
+    "h412_qdb-d1e37609": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e37634": [],
+    "h412_qdb-d1e37657": [],
+    "h412_qdb-d1e37682": [],
+    "h412_qdb-d1e37709": [],
+    "h412_qdb-d1e37734": [],
+    "h412_qdb-d1e37757": [],
+    "h412_qdb-d1e37780": [],
+    "h412_qdb-d1e37805": [],
+    "h412_qdb-d1e37833": [],
+    "h412_qdb-d1e37858": [],
+    "h412_qdb-d1e37881": [],
+    "h412_qdb-d1e37908": [],
+    "h412_qdb-d1e37935": [],
+    "h412_qdb-d1e37962": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e37989": [],
+    "h412_qdb-d1e38016": [],
+    "h412_qdb-d1e38041": [],
+    "h412_qdb-d1e38063": [],
+    "h412_qdb-d1e38112": [],
+    "h412_qdb-d1e38135": [
+        {
+            "text": "Krailhof",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Krailhof"
+            ]
+        }
+    ],
+    "h412_qdb-d1e38160": [],
+    "h412_qdb-d1e38185": [],
+    "h412_qdb-d1e38212": [
+        {
+            "text": "Königswerth Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Königswerth Egerld."
+            ]
+        }
+    ],
+    "h412_qdb-d1e38237": [],
+    "h412_qdb-d1e38262": [],
+    "h412_qdb-d1e38305": [],
+    "h412_qdb-d1e38328": [],
+    "h412_qdb-d1e38355": [],
+    "h412_qdb-d1e38379": [],
+    "h412_qdb-d1e38400": [],
+    "h412_qdb-d1e38473": [],
+    "h412_qdb-d1e38496": [],
+    "h412_qdb-d1e38519": [],
+    "h412_qdb-d1e38544": [],
+    "h412_qdb-d1e38572": [
+        {
+            "text": "swTraunv.:OÖ (1860)",
+            "type": "geo",
+            "corresp": "this:ZO",
+            "id": "tu-116050.51",
+            "placeName": [
+                "swTraunv.:OÖ (1860)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e38624": [],
+    "h412_qdb-d1e38649": [],
+    "h412_qdb-d1e38684": [],
+    "h412_qdb-d1e38755": [],
+    "h412_qdb-d1e38803": [],
+    "h412_qdb-d1e38830": [],
+    "h412_qdb-d1e38853": [],
+    "h412_qdb-d1e38878": [],
+    "h412_qdb-d1e38903": [],
+    "h412_qdb-d1e38936": [],
+    "h412_qdb-d1e38965": [],
+    "h412_qdb-d1e39017": [],
+    "h412_qdb-d1e39085": [],
+    "h412_qdb-d1e39108": [],
+    "h412_qdb-d1e39135": [],
+    "h412_qdb-d1e39160": [],
+    "h412_qdb-d1e39185": [],
+    "h412_qdbn-d16e33199": [],
+    "h412_qdb-d1e39243": [],
+    "h412_qdb-d1e39319": [],
+    "h412_qdb-d1e39345": [],
+    "h412_qdb-d1e39368": [],
+    "h412_qdb-d1e39421": [],
+    "h412_qdb-d1e39444": [],
+    "h412_qdb-d1e39471": [],
+    "h412_qdb-d1e39499": [],
+    "h412_qdb-d1e39565": [
+        {
+            "text": "MittelSt.",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "MittelSt."
+            ]
+        }
+    ],
+    "h412_qdb-d1e39588": [
+        {
+            "text": "Hobitschau Wisch. (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hobitschau Wisch. (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e39611": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e39636": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e39703": [],
+    "h412_qdb-d1e39734": [],
+    "h412_qdb-d1e39755": [],
+    "h412_qdb-d1e39781": [],
+    "h412_qdb-d1e39811": [],
+    "h412_qdb-d1e39843": [],
+    "h412_qdb-d1e39870": [],
+    "h412_qdb-d1e39895": [],
+    "h412_qdb-d1e39921": [],
+    "h412_qdb-d1e39948": [],
+    "h412_qdb-d1e39975": [],
+    "h412_qdb-d1e40020": [],
+    "h412_qdb-d1e40045": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e40073": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e40119": [
+        {
+            "text": "SI Pladen (It.) ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Pladen (It.) ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e40168": [],
+    "h412_qdb-d1e40193": [],
+    "h412_qdb-d1e40240": [],
+    "h412_qdb-d1e40263": [],
+    "h412_qdb-d1e40288": [],
+    "h412_qdb-d1e40313": [],
+    "h412_qdb-d1e40337": [],
+    "h412_qdb-d1e40412": [],
+    "h412_qdb-d1e40437": [],
+    "h412_qdb-d1e40460": [],
+    "h412_qdb-d1e40512": [],
+    "h412_qdb-d1e40537": [],
+    "h412_qdb-d1e40562": [],
+    "h412_qdb-d1e40589": [],
+    "h412_qdb-d1e40618": [],
+    "h412_qdb-d1e40644": [],
+    "h412_qdb-d1e40687": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e40710": [],
+    "h412_qdb-d1e40740": [],
+    "h412_qdb-d1e40765": [],
+    "h412_qdb-d1e40812": [],
+    "h412_qdb-d1e40864": [],
+    "h412_qdb-d1e40887": [],
+    "h412_qdb-d1e40933": [],
+    "h412_qdb-d1e40958": [],
+    "h412_qdb-d1e41007": [
+        {
+            "text": "VUMB in NÖ ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "VUMB in NÖ ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e41033": [],
+    "h412_qdb-d1e41058": [],
+    "h412_qdb-d1e41081": [],
+    "h412_qdb-d1e41104": [],
+    "h412_qdb-d1e41131": [],
+    "h412_qdb-d1e41158": [],
+    "h412_qdb-d1e41186": [],
+    "h412_qdbn-d16e34885": [
+        {
+            "text": "Deutsch Schützen",
+            "type": "geo",
+            "corresp": "this:LT2",
+            "placeName": [
+                "Deutsch Schützen"
+            ]
+        },
+        {
+            "text": "Deutsch Schützen",
+            "type": "geo",
+            "corresp": "this:LT3",
+            "placeName": [
+                "Deutsch Schützen"
+            ]
+        },
+        {
+            "text": "Bildern",
+            "type": "geo",
+            "corresp": "this:LT4",
+            "placeName": [
+                "Bildern"
+            ]
+        }
+    ],
+    "h412_qdb-d1e41253": [],
+    "h412_qdb-d1e41278": [],
+    "h412_qdb-d1e41326": [],
+    "h412_qdb-d1e41349": [],
+    "h412_qdb-d1e41370": [],
+    "h412_qdb-d1e41393": [],
+    "h412_qdb-d1e41416": [],
+    "h412_qdb-d1e41436": [],
+    "h412_qdb-d1e41466": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e41491": [],
+    "h412_qdb-d1e41516": [],
+    "h412_qdb-d1e41537": [],
+    "h412_qdb-d1e41567": [],
+    "h412_qdb-d1e41619": [],
+    "h412_qdb-d1e41642": [],
+    "h412_qdb-d1e41667": [],
+    "h412_qdb-d1e41692": [],
+    "h412_qdb-d1e41715": [],
+    "h412_qdb-d1e41822": [],
+    "h412_qdb-d1e41847": [],
+    "h412_qdb-d1e41870": [],
+    "h412_qdb-d1e41895": [],
+    "h412_qdb-d1e41963": [],
+    "h412_qdb-d1e41992": [],
+    "h412_qdb-d1e42020": [],
+    "h412_qdb-d1e42043": [],
+    "h412_qdb-d1e42068": [],
+    "h412_qdb-d1e42093": [],
+    "h412_qdb-d1e42116": [],
+    "h412_qdb-d1e42185": [],
+    "h412_qdb-d1e42212": [],
+    "h412_qdb-d1e42237": [],
+    "h412_qdb-d1e42306": [],
+    "h412_qdb-d1e42343": [],
+    "h412_qdb-d1e42366": [
+        {
+            "text": "Lusern",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Lusern"
+            ]
+        }
+    ],
+    "h412_qdb-d1e42402": [],
+    "h412_qdb-d1e42427": [],
+    "h412_qdb-d1e42475": [
+        {
+            "text": "Üi",
+            "type": "geo",
+            "corresp": "this:LT1",
+            "placeName": [
+                "Üi"
+            ]
+        }
+    ],
+    "h412_qdb-d1e42500": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e42523": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e42548": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e42571": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e42601": [],
+    "h412_qdb-d1e42626": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e42649": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e42672": [
+        {
+            "text": "SI Zahre (It.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Zahre (It.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e42695": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e42745": [],
+    "h412_qdb-d1e42768": [],
+    "h412_qdb-d1e42791": [],
+    "h412_qdb-d1e42824": [],
+    "h412_qdb-d1e42849": [],
+    "h412_qdb-d1e42904": [],
+    "h412_qdb-d1e42929": [],
+    "h412_qdb-d1e42954": [],
+    "h412_qdb-d1e43037": [],
+    "h412_qdb-d1e43135": [],
+    "h412_qdb-d1e43159": [],
+    "h412_qdb-d1e43182": [],
+    "h412_qdb-d1e43232": [
+        {
+            "text": "SI Pladen (It.) ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SI Pladen (It.) ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e43319": [],
+    "h412_qdb-d1e43351": [],
+    "h412_qdb-d1e43376": [],
+    "h412_qdb-d1e43401": [],
+    "h412_qdb-d1e43430": [],
+    "h412_qdb-d1e43454": [],
+    "h412_qdb-d1e43477": [],
+    "h412_qdb-d1e43500": [],
+    "h412_qdb-d1e43564": [],
+    "h412_qdb-d1e43593": [],
+    "h412_qdb-d1e43637": [],
+    "h412_qdb-d1e43662": [],
+    "h412_qdb-d1e43687": [],
+    "h412_qdb-d1e43713": [],
+    "h412_qdb-d1e43738": [],
+    "h412_qdb-d1e43761": [],
+    "h412_qdb-d1e43815": [],
+    "h412_qdb-d1e43838": [],
+    "h412_qdb-d1e43863": [],
+    "h412_qdb-d1e43888": [],
+    "h412_qdb-d1e43913": [],
+    "h412_qdb-d1e43936": [],
+    "h412_qdb-d1e43961": [],
+    "h412_qdb-d1e43987": [
+        {
+            "text": "Grusb. SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Grusb. SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e44014": [],
+    "h412_qdb-d1e44039": [],
+    "h412_qdb-d1e44072": [],
+    "h412_qdb-d1e44155": [],
+    "h412_qdb-d1e44178": [],
+    "h412_qdb-d1e44201": [],
+    "h412_qdb-d1e44224": [],
+    "h412_qdb-d1e44246": [],
+    "h412_qdb-d1e44271": [],
+    "h412_qdb-d1e44294": [
+        {
+            "text": "Rosenbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosenbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e44319": [
+        {
+            "text": "Pratsch SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Pratsch SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e44344": [],
+    "h412_qdb-d1e44367": [],
+    "h412_qdb-d1e44392": [],
+    "h412_qdb-d1e44417": [],
+    "h412_qdb-d1e44442": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e44467": [],
+    "h412_qdb-d1e44516": [],
+    "h412_qdb-d1e44539": [],
+    "h412_qdb-d1e44575": [],
+    "h412_qdb-d1e44600": [],
+    "h412_qdb-d1e44623": [],
+    "h412_qdb-d1e44646": [],
+    "h412_qdb-d1e44671": [],
+    "h412_qdb-d1e44692": [],
+    "h412_qdb-d1e44764": [],
+    "h412_qdb-d1e44788": [],
+    "h412_qdb-d1e44813": [],
+    "h412_qdb-d1e44838": [],
+    "h412_qdb-d1e44863": [],
+    "h412_qdb-d1e44886": [],
+    "h412_qdb-d1e44911": [],
+    "h412_qdb-d1e44936": [],
+    "h412_qdb-d1e44961": [],
+    "h412_qdb-d1e44984": [
+        {
+            "text": "Pfarrkirchen",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Pfarrkirchen"
+            ]
+        }
+    ],
+    "h412_qdb-d1e45007": [
+        {
+            "text": "Irrseebecken",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Irrseebecken"
+            ]
+        }
+    ],
+    "h412_qdb-d1e45030": [],
+    "h412_qdb-d1e45058": [],
+    "h412_qdb-d1e45083": [],
+    "h412_qdb-d1e45108": [
+        {
+            "text": "Gr.Tajax SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Gr.Tajax SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e45151": [],
+    "h412_qdb-d1e45178": [],
+    "h412_qdb-d1e45203": [],
+    "h412_qdb-d1e45228": [],
+    "h412_qdb-d1e45255": [],
+    "h412_qdb-d1e45299": [],
+    "h412_qdb-d1e45332": [],
+    "h412_qdb-d1e45355": [],
+    "h412_qdb-d1e45378": [
+        {
+            "text": "Eis. Pust. Defr.",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Eis. Pust. Defr."
+            ]
+        }
+    ],
+    "h412_qdb-d1e45403": [],
+    "h412_qdb-d1e45428": [
+        {
+            "text": "Eis. Pust. Defr.",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Eis. Pust. Defr."
+            ]
+        }
+    ],
+    "h412_qdb-d1e45505": [],
+    "h412_qdb-d1e45529": [],
+    "h412_qdb-d1e45552": [],
+    "h412_qdb-d1e45572": [],
+    "h412_qdb-d1e45593": [],
+    "h412_qdb-d1e45613": [],
+    "h412_qdb-d1e45638": [],
+    "h412_qdb-d1e45661": [],
+    "h412_qdb-d1e45686": [],
+    "h412_qdb-d1e45754": [],
+    "h412_qdb-d1e45779": [],
+    "h412_qdb-d1e45820": [],
+    "h412_qdb-d1e45846": [],
+    "h412_qdb-d1e45889": [],
+    "h412_qdb-d1e45939": [],
+    "h412_qdb-d1e45963": [],
+    "h412_qdb-d1e45986": [],
+    "h412_qdb-d1e46009": [],
+    "h412_qdb-d1e46038": [],
+    "h412_qdb-d1e46063": [
+        {
+            "text": "Schöllschitz Brünn (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Schöllschitz Brünn (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e46111": [],
+    "h412_qdb-d1e46143": [],
+    "h412_qdb-d1e46183": [],
+    "h412_qdb-d1e46220": [],
+    "h412_qdb-d1e46257": [],
+    "h412_qdb-d1e46296": [],
+    "h412_qdb-d1e46330": [],
+    "h412_qdb-d1e46385": [],
+    "h412_qdb-d1e46408": [],
+    "h412_qdb-d1e46465": [],
+    "h412_qdb-d1e46492": [],
+    "h412_qdb-d1e46515": [],
+    "h412_qdb-d1e46535": [],
+    "h412_qdb-d1e46555": [],
+    "h412_qdb-d1e46575": [],
+    "h412_qdb-d1e46602": [],
+    "h412_qdb-d1e46625": [],
+    "h412_qdb-d1e46648": [],
+    "h412_qdb-d1e46671": [],
+    "h412_qdb-d1e46722": [],
+    "h412_qdb-d1e46753": [],
+    "h412_qdb-d1e46796": [],
+    "h412_qdb-d1e46821": [],
+    "h412_qdb-d1e46846": [],
+    "h412_qdb-d1e46898": [],
+    "h412_qdb-d1e46925": [],
+    "h412_qdb-d1e46957": [],
+    "h412_qdb-d1e46981": [],
+    "h412_qdb-d1e47009": [],
+    "h412_qdb-d1e47053": [],
+    "h412_qdb-d1e47078": [],
+    "h412_qdb-d1e47105": [
+        {
+            "text": "SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e47134": [],
+    "h412_qdb-d1e47159": [],
+    "h412_qdb-d1e47186": [],
+    "h412_qdb-d1e47209": [],
+    "h412_qdb-d1e47234": [],
+    "h412_qdb-d1e47257": [],
+    "h412_qdb-d1e47283": [],
+    "h412_qdb-d1e47340": [],
+    "h412_qdb-d1e47365": [],
+    "h412_qdb-d1e47396": [],
+    "h412_qdb-d1e47423": [],
+    "h412_qdb-d1e47473": [],
+    "h412_qdb-d1e47498": [],
+    "h412_qdb-d1e47523": [],
+    "h412_qdb-d1e47548": [
+        {
+            "text": "SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "SMä."
+            ]
+        }
+    ],
+    "h412_qdb-d1e47613": [],
+    "h412_qdb-d1e47642": [],
+    "h412_qdb-d1e47696": [],
+    "h412_qdb-d1e47728": [],
+    "h412_qdb-d1e47753": [],
+    "h412_qdb-d1e47776": [
+        {
+            "text": "Harbach",
+            "type": "geo",
+            "corresp": "this:LT2",
+            "placeName": [
+                "Harbach"
+            ]
+        }
+    ],
+    "h412_qdb-d1e47816": [],
+    "h412_qdb-d1e47848": [],
+    "h412_qdb-d1e47872": [],
+    "h412_qdb-d1e47895": [],
+    "h412_qdb-d1e47931": [],
+    "h412_qdb-d1e47956": [],
+    "h412_qdb-d1e47979": [],
+    "h412_qdb-d1e48000": [],
+    "h412_qdb-d1e48026": [
+        {
+            "text": "VUMB in NÖ ## tw. LT-O",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "VUMB in NÖ ## tw. LT-O"
+            ]
+        }
+    ],
+    "h412_qdb-d1e48051": [],
+    "h412_qdb-d1e48083": [],
+    "h412_qdb-d1e48108": [],
+    "h412_qdb-d1e48137": [],
+    "h412_qdb-d1e48233": [],
+    "h412_qdb-d1e48278": [],
+    "h412_qdb-d1e48302": [
+        {
+            "text": "Schöllschitz Brünn (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Schöllschitz Brünn (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e48331": [
+        {
+            "text": "Schöllschitz Brünn (Tschech.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Schöllschitz Brünn (Tschech.)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e48356": [],
+    "h412_qdb-d1e48383": [],
+    "h412_qdb-d1e48403": [],
+    "h412_qdb-d1e48526": [
+        {
+            "text": "Raabtl.",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Raabtl."
+            ]
+        }
+    ],
+    "h412_qdb-d1e48551": [],
+    "h412_qdb-d1e48581": [],
+    "h412_qdb-d1e48629": [],
+    "h412_qdb-d1e48654": [
+        {
+            "text": "Weer, Unterinntl.",
+            "type": "geo",
+            "corresp": "this:KT1",
+            "placeName": [
+                "Weer, Unterinntl."
+            ]
+        }
+    ],
+    "h412_qdb-d1e48677": [],
+    "h412_qdb-d1e48720": [],
+    "h412_qdb-d1e48745": [],
+    "h412_qdb-d1e48768": [],
+    "h412_qdb-d1e48791": [],
+    "h412_qdb-d1e48816": [],
+    "h412_qdb-d1e48837": [],
+    "h412_qdb-d1e48862": [],
+    "h412_qdb-d1e48885": [],
+    "h412_qdb-d1e48906": [],
+    "h412_qdb-d1e48931": [],
+    "h412_qdb-d1e48957": [],
+    "h412_qdb-d1e48982": [],
+    "h412_qdb-d1e49007": [],
+    "h412_qdb-d1e49030": [],
+    "h412_qdb-d1e49055": [],
+    "h412_qdb-d1e49080": [],
+    "h412_qdb-d1e49103": [],
+    "h412_qdb-d1e49126": [],
+    "h412_qdb-d1e49235": [],
+    "h412_qdb-d1e49292": [],
+    "h412_qdb-d1e49315": [],
+    "h412_qdb-d1e49342": [],
+    "h412_qdb-d1e49376": [],
+    "h412_qdb-d1e49405": [],
+    "h412_qdb-d1e49432": [],
+    "h412_qdb-d1e49468": [],
+    "h412_qdb-d1e49589": [
+        {
+            "text": "Sonnbg. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sonnbg. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e49640": [],
+    "h412_qdb-d1e49667": [],
+    "h412_qdb-d1e49692": [],
+    "h412_qdb-d1e49767": [],
+    "h412_qdb-d1e49796": [],
+    "h412_qdb-d1e49822": [],
+    "h412_qdb-d1e49843": [
+        {
+            "text": "Ahrntl.",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Ahrntl."
+            ]
+        }
+    ],
+    "h412_qdb-d1e49872": [
+        {
+            "text": "Mühlwald, Lappach",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Mühlwald, Lappach"
+            ]
+        }
+    ],
+    "h412_qdb-d1e49947": [],
+    "h412_qdb-d1e49972": [],
+    "h412_qdb-d1e50002": [],
+    "h412_qdb-d1e50048": [
+        {
+            "text": "Zill. Defr. Pust.",
+            "type": "geo",
+            "corresp": "this:LT2",
+            "placeName": [
+                "Zill. Defr. Pust."
+            ]
+        }
+    ],
+    "h412_qdb-d1e50089": [
+        {
+            "text": "Tux. Zill.",
+            "type": "geo",
+            "corresp": "this:LT1",
+            "placeName": [
+                "Tux. Zill."
+            ]
+        }
+    ],
+    "h412_qdb-d1e50141": [],
+    "h412_qdb-d1e50166": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e50193": [],
+    "h412_qdb-d1e50218": [],
+    "h412_qdb-d1e50285": [],
+    "h412_qdb-d1e50321": [],
+    "h412_qdb-d1e50382": [],
+    "h412_qdb-d1e50435": [],
+    "h412_qdb-d1e50458": [],
+    "h412_qdb-d1e50519": [],
+    "h412_qdb-d1e50543": [],
+    "h412_qdb-d1e50568": [],
+    "h412_qdb-d1e50591": [],
+    "h412_qdb-d1e50616": [],
+    "h412_qdb-d1e50641": [],
+    "h412_qdb-d1e50664": [],
+    "h412_qdb-d1e50688": [],
+    "h412_qdb-d1e50713": [],
+    "h412_qdb-d1e50744": [],
+    "h412_qdb-d1e50771": [],
+    "h412_qdb-d1e50800": [],
+    "h412_qdb-d1e50859": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e50880": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e50905": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e50943": [
+        {
+            "text": "Rosent. SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Rosent. SBö."
+            ]
+        }
+    ],
+    "h412_qdb-d1e50968": [],
+    "h412_qdb-d1e51016": [],
+    "h412_qdb-d1e51080": [],
+    "h412_qdb-d1e51104": [],
+    "h412_qdb-d1e51152": [],
+    "h412_qdb-d1e51219": [],
+    "h412_qdb-d1e51253": [],
+    "h412_qdb-d1e51376": [],
+    "h412_qdb-d1e51402": [],
+    "h412_qdb-d1e51420": [],
+    "h412_qdb-d1e51445": [],
+    "h412_qdb-d1e51469": [],
+    "h412_qdb-d1e51513": [],
+    "h412_qdb-d1e51537": [],
+    "h412_qdb-d1e51560": [],
+    "h412_qdb-d1e51583": [],
+    "h412_qdb-d1e51631": [
+        {
+            "text": "Wadetstift SBö. [2o/2.]",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Wadetstift SBö. [2o/2.]"
+            ]
+        }
+    ],
+    "h412_qdb-d1e51676": [],
+    "h412_qdb-d1e51701": [],
+    "h412_qdb-d1e51726": [],
+    "h412_qdb-d1e51802": [],
+    "h412_qdb-d1e51871": [
+        {
+            "text": "Hallstatt OÖ.",
+            "type": "geo",
+            "corresp": "this:LT1",
+            "placeName": [
+                "Hallstatt OÖ."
+            ]
+        }
+    ],
+    "h412_qdb-d1e51894": [],
+    "h412_qdb-d1e51946": [
+        {
+            "text": "Guesan Kä.<certainty assertedValue=\"uncertain\" locus=\"value\"/>",
+            "type": "geo",
+            "corresp": "this:BD/LT1",
+            "placeName": [
+                "Guesan Kä.<certainty assertedValue=\"uncertain\" locus=\"value\"/>"
+            ]
+        }
+    ],
+    "h412_qdb-d1e51974": [],
+    "h412_qdb-d1e51999": [],
+    "h412_qdb-d1e52020": [],
+    "h412_qdb-d1e52045": [],
+    "h412_qdb-d1e52071": [],
+    "h412_qdb-d1e52094": [],
+    "h412_qdb-d1e52121": [],
+    "h412_qdb-d1e52150": [],
+    "h412_qdb-d1e52176": [],
+    "h412_qdb-d1e52201": [],
+    "h412_qdb-d1e52231": [],
+    "h412_qdb-d1e52256": [],
+    "h412_qdb-d1e52281": [
+        {
+            "text": "Weident. WRum.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Weident. WRum."
+            ]
+        }
+    ],
+    "h412_qdb-d1e52306": [],
+    "h412_qdb-d1e52331": [],
+    "h412_qdb-d1e52408": [],
+    "h412_qdb-d1e52431": [],
+    "h412_qdb-d1e52458": [],
+    "h412_qdb-d1e52485": [
+        {
+            "text": "Depoldowitz, BöW. <certainty assertedValue=\"unknown\" locus=\"value\"/>",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Depoldowitz, BöW. <certainty assertedValue=\"unknown\" locus=\"value\"/>"
+            ]
+        }
+    ],
+    "h412_qdb-d1e52588": [],
+    "h412_qdb-d1e52613": [
+        {
+            "text": "Umg. von Klagenfurt <certainty assertedValue=\"unknown\" locus=\"value\"/>",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Umg. von Klagenfurt <certainty assertedValue=\"unknown\" locus=\"value\"/>"
+            ]
+        }
+    ],
+    "h412_qdb-d1e52638": [],
+    "h412_qdb-d1e52665": [
+        {
+            "text": "Egerland",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Egerland"
+            ]
+        }
+    ],
+    "h412_qdb-d1e52692": [
+        {
+            "text": "Egerland",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Egerland"
+            ]
+        }
+    ],
+    "h412_qdb-d1e52719": [],
+    "h412_qdb-d1e52745": [],
+    "h412_qdb-d1e52768": [],
+    "h412_qdb-d1e52793": [],
+    "h412_qdb-d1e52816": [],
+    "h412_qdb-d1e52841": [
+        {
+            "text": "Kirchbg. am Wechsel",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Kirchbg. am Wechsel"
+            ]
+        }
+    ],
+    "h412_qdb-d1e52864": [
+        {
+            "text": "swTraunv.:OÖ (1860)",
+            "type": "geo",
+            "corresp": "this:ZO",
+            "id": "tu-116131.2",
+            "placeName": [
+                "swTraunv.:OÖ (1860)"
+            ]
+        }
+    ],
+    "h412_qdb-d1e52889": [],
+    "h412_qdb-d1e52918": [],
+    "h412_qdb-d1e52996": [],
+    "h412_qdb-d1e53019": [],
+    "h412_qdb-d1e53047": [],
+    "h412_qdb-d1e53070": [],
+    "h412_qdb-d1e53234": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53261": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53290": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53321": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53352": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53379": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53410": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53515": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53546": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53615": [
+        {
+            "text": "Heinrichsöd SBö. [2o/2.]",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Heinrichsöd SBö. [2o/2.]"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53744": [
+        {
+            "text": "Weident. WRum.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Weident. WRum."
+            ]
+        }
+    ],
+    "h412_qdb-d1e53772": [
+        {
+            "text": "Weident. WRum.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Weident. WRum."
+            ]
+        }
+    ],
+    "h412_qdb-d1e53795": [
+        {
+            "text": "Weident. WRum.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Weident. WRum."
+            ]
+        }
+    ],
+    "h412_qdb-d1e53818": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53843": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53866": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53888": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e53914": [],
+    "h412_qdb-d1e53940": [],
+    "h412_qdb-d1e53968": [],
+    "h412_qdb-d1e53993": [],
+    "h412_qdb-d1e54070": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e54152": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e54187": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e54212": [
+        {
+            "text": "Weident. WRum.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Weident. WRum."
+            ]
+        }
+    ],
+    "h412_qdb-d1e54271": [],
+    "h412_qdb-d1e54302": [],
+    "h412_qdb-d1e54329": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e54356": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h412_qdb-d1e54381": [],
+    "h412_qdb-d1e54404": [
+        {
+            "text": "Wadetstift SBö. [2o/2.]",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Wadetstift SBö. [2o/2.]"
+            ]
+        }
+    ],
+    "h412_qdb-d1e54552": [],
+    "h412_qdb-d1e54580": [],
+    "h412_qdb-d1e54604": [],
+    "h412_qdb-d1e54632": [],
+    "h412_qdb-d1e54660": [],
+    "h412_qdb-d1e54689": [],
+    "h412_qdb-d1e54718": [],
+    "h412_qdb-d1e54741": [],
+    "h412_qdb-d1e54763": [],
+    "h412_qdb-d1e54797": [],
+    "h412_qdb-d1e54833": [],
+    "h412_qdb-d1e54862": [],
+    "h412_qdb-d1e54887": [],
+    "h412_qdb-d1e54925": [],
+    "h412_qdb-d1e54950": [],
+    "h412_qdb-d1e54977": [],
+    "h412_qdb-d1e55012": [],
+    "h412_qdb-d1e55040": [],
+    "h412_qdb-d1e55088": [],
+    "h412_qdb-d1e55113": [],
+    "h412_qdb-d1e55163": [],
+    "h412_qdb-d1e55201": [],
+    "h412_qdb-d1e55224": [],
+    "h412_qdb-d1e55299": [],
+    "h412_qdb-d1e55322": [],
+    "h412_qdb-d1e55347": [],
+    "h412_qdb-d1e55371": [],
+    "h412_qdb-d1e55394": [],
+    "h412_qdb-d1e55417": [],
+    "h412_qdb-d1e55440": [
+        {
+            "text": "Großdf. WUng. [2o/2.]",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Großdf. WUng. [2o/2.]"
+            ]
+        }
+    ],
+    "h412_qdbn-d16e46942": [],
+    "h412_qdbn-d16e46961": [],
+    "h412_qdbn-d16e46985": [
+        {
+            "text": "Deutsch Schützen",
+            "type": "geo",
+            "corresp": "this:LT2",
+            "placeName": [
+                "Deutsch Schützen"
+            ]
+        },
+        {
+            "text": "Deutsch Schützen",
+            "type": "geo",
+            "corresp": "this:LT3",
+            "placeName": [
+                "Deutsch Schützen"
+            ]
+        },
+        {
+            "text": "Bildern",
+            "type": "geo",
+            "corresp": "this:LT4",
+            "placeName": [
+                "Bildern"
+            ]
+        }
+    ],
+    "h412_qdb-d1e55558": [],
+    "h412_qdbn-d16e47039": [],
+    "h420_qdb-d1e12117": [],
+    "h420_qdb-d1e12146": [],
+    "h420_qdb-d1e12171": [],
+    "h420_qdb-d1e12204": [],
+    "h420_qdb-d1e12229": [],
+    "h420_qdb-d1e12254": [],
+    "h420_qdb-d1e12280": [],
+    "h420_qdb-d1e12307": [],
+    "h420_qdb-d1e12332": [],
+    "h420_qdb-d1e12359": [],
+    "h420_qdb-d1e12412": [],
+    "h420_qdb-d1e12441": [],
+    "h420_qdb-d1e12466": [],
+    "h420_qdb-d1e12491": [],
+    "h420_qdb-d1e12518": [],
+    "h420_qdb-d1e12543": [],
+    "h420_qdb-d1e12571": [],
+    "h420_qdb-d1e12596": [],
+    "h420_qdb-d1e12621": [],
+    "h420_qdb-d1e12753": [],
+    "h420_qdb-d1e12810": [],
+    "h420_qdb-d1e12853": [],
+    "h420_qdb-d1e12881": [],
+    "h420_qdb-d1e12910": [],
+    "h420_qdb-d1e12954": [],
+    "h420_qdb-d1e12977": [],
+    "h420_qdb-d1e13000": [],
+    "h420_qdb-d1e13023": [],
+    "h420_qdb-d1e13046": [],
+    "h420_qdb-d1e13069": [],
+    "h420_qdb-d1e13092": [],
+    "h420_qdb-d1e13115": [],
+    "h420_qdb-d1e13139": [],
+    "h420_qdb-d1e13164": [],
+    "h420_qdb-d1e13189": [],
+    "h420_qdb-d1e13216": [],
+    "h420_qdb-d1e13243": [],
+    "h420_qdb-d1e13274": [],
+    "h420_qdb-d1e13299": [],
+    "h420_qdb-d1e13322": [],
+    "h420_qdb-d1e13352": [],
+    "h420_qdb-d1e13384": [],
+    "h420_qdb-d1e13409": [],
+    "h420_qdb-d1e13435": [],
+    "h420_qdb-d1e13458": [],
+    "h420_qdb-d1e13483": [],
+    "h420_qdb-d1e13508": [],
+    "h420_qdb-d1e13574": [],
+    "h420_qdb-d1e13610": [],
+    "h420_qdb-d1e13648": [],
+    "h420_qdb-d1e13686": [],
+    "h420_qdb-d1e13709": [],
+    "h420_qdb-d1e13737": [],
+    "h420_qdb-d1e13764": [],
+    "h420_qdb-d1e13851": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h420_qdb-d1e13882": [],
+    "h420_qdb-d1e13911": [],
+    "h420_qdb-d1e13940": [],
+    "h420_qdb-d1e13971": [],
+    "h420_qdb-d1e14043": [],
+    "h420_qdb-d1e14069": [],
+    "h420_qdb-d1e14117": [],
+    "h420_qdb-d1e14148": [],
+    "h420_qdb-d1e14177": [],
+    "h420_qdb-d1e14206": [],
+    "h420_qdb-d1e14233": [],
+    "h420_qdb-d1e14260": [],
+    "h420_qdb-d1e14291": [],
+    "h420_qdb-d1e14318": [],
+    "h420_qdb-d1e14347": [],
+    "h420_qdb-d1e14378": [],
+    "h420_qdb-d1e14408": [],
+    "h420_qdb-d1e14435": [],
+    "h420_qdb-d1e14460": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h420_qdb-d1e14489": [],
+    "h420_qdb-d1e14514": [],
+    "h412_qdbn-d16e49179": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h412_qdbn-d16e49201": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e70": [],
+    "h421_qdb-d1e99": [],
+    "h421_qdb-d1e124": [],
+    "h421_qdb-d1e149": [],
+    "h421_qdb-d1e178": [],
+    "h421_qdb-d1e239": [],
+    "h421_qdb-d1e266": [],
+    "h421_qdb-d1e290": [],
+    "h421_qdb-d1e315": [
+        {
+            "text": "Gamlitz Ggd.",
+            "type": "geo",
+            "corresp": "this:QU",
+            "placeName": [
+                "Gamlitz Ggd."
+            ]
+        }
+    ],
+    "h421_qdb-d1e493": [
+        {
+            "text": "Stuben BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Stuben BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e528": [
+        {
+            "text": "Stuben BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Stuben BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e566": [
+        {
+            "text": "Plattetschl. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Plattetschl. BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e604": [],
+    "h421_qdb-d1e629": [],
+    "h421_qdb-d1e654": [],
+    "h421_qdb-d1e679": [
+        {
+            "text": "Zarz:sbair.SI",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Zarz:sbair.SI"
+            ]
+        }
+    ],
+    "h421_qdb-d1e708": [],
+    "h421_qdb-d1e823": [],
+    "h421_qdb-d1e873": [],
+    "h421_qdb-d1e910": [],
+    "h421_qdb-d1e937": [],
+    "h421_qdb-d1e964": [],
+    "h421_qdb-d1e991": [],
+    "h421_qdb-d1e1024": [],
+    "h421_qdb-d1e1050": [],
+    "h421_qdb-d1e1075": [],
+    "h421_qdb-d1e1100": [],
+    "h421_qdb-d1e1129": [],
+    "h421_qdb-d1e1152": [],
+    "h421_qdb-d1e1179": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e1207": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e1317": [],
+    "h421_qdb-d1e1344": [],
+    "h421_qdb-d1e1369": [],
+    "h421_qdb-d1e1396": [],
+    "h421_qdb-d1e1425": [],
+    "h421_qdb-d1e1454": [],
+    "h421_qdb-d1e1481": [],
+    "h421_qdb-d1e1507": [],
+    "h421_qdb-d1e1541": [],
+    "h421_qdb-d1e1573": [],
+    "h421_qdb-d1e1598": [],
+    "h421_qdb-d1e1623": [],
+    "h421_qdb-d1e1646": [],
+    "h421_qdb-d1e1672": [],
+    "h421_qdb-d1e1692": [],
+    "h421_qdb-d1e1725": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e1759": [],
+    "h421_qdb-d1e1791": [],
+    "h421_qdb-d1e1817": [],
+    "h421_qdb-d1e1855": [],
+    "h421_qdb-d1e1893": [
+        {
+            "text": "Dobrzan Egerld.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Dobrzan Egerld."
+            ]
+        }
+    ],
+    "h421_qdb-d1e1929": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h421_qdb-d1e1954": [
+        {
+            "text": "Obermösel in Gm. Mösel Gott.(Slow.)",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Obermösel in Gm. Mösel Gott.(Slow.)"
+            ]
+        }
+    ],
+    "h421_qdb-d1e1994": [
+        {
+            "text": "Tullnitz SMä.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Tullnitz SMä."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2021": [
+        {
+            "text": "Absroth Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Absroth Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2051": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2080": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2107": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2132": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2162": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2192": [
+        {
+            "text": "Sirb Egerl.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Sirb Egerl."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2240": [],
+    "h421_qdb-d1e2267": [],
+    "h421_qdb-d1e2307": [],
+    "h421_qdb-d1e2347": [
+        {
+            "text": "Kuschwarda BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Kuschwarda BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e2379": [],
+    "h421_qdb-d1e2404": [],
+    "h421_qdb-d1e2427": [
+        {
+            "text": "Marb-g. Slow.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Marb-g. Slow."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2452": [
+        {
+            "text": "Marb-g. Slow.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Marb-g. Slow."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2477": [],
+    "h421_qdb-d1e2514": [],
+    "h421_qdb-d1e2541": [],
+    "h421_qdb-d1e2577": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2604": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2629": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2652": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2677": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2706": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2731": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2754": [
+        {
+            "text": "Hohenfurth SBö.",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "Hohenfurth SBö."
+            ]
+        }
+    ],
+    "h421_qdb-d1e2777": [],
+    "h421_qdb-d1e2805": [],
+    "h421_qdb-d1e2830": [],
+    "h421_qdb-d1e2953": [],
+    "h421_qdb-d1e2978": [],
+    "h421_qdb-d1e3001": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e3028": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e3055": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e3082": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e3108": [
+        {
+            "text": "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW",
+            "type": "geo",
+            "corresp": "this:QDB",
+            "placeName": [
+                "(Leimsgrub u. Moarhäuser in Gm.) Schönbg. BöW"
+            ]
+        }
+    ],
+    "h421_qdb-d1e3139": [],
+    "h421_qdb-d1e97790": []
+}
